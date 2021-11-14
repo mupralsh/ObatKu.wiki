@@ -1,4 +1,3 @@
-**Privacy Policy**
 P. Alsyah built the  ObatKu – Ceklis Pengobatan dan Edukasi Penyakit app as a Free app. This SERVICE is provided by P. Alsyah at no cost and is intended for use as is.
 
 This page is used to inform users regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
