@@ -1,3 +1,10 @@
+Referensi:
+https://www.uptodate.com/contents/table-of-contents/patient-information
+https://emedicine.medscape.com/article/241381-overview
+https://www.who.int/health-topics/hypertension#:~:text=Hypertension%2C%20also%20known%20as%20high,pumps%20blood%20into%20the%20vessels.
+https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/symptoms-causes/syc-20373410
+
+
 **HIPERTENSI **
 Apa yang dimaksud Hipertensi?
 Hipertensi adalah penyakit tekanan darah tinggi yang umumnya tidak menimbulkan gejala, namun kondisi tekanan darah yang tinggi jika dibiarkan akan memberikan risiko tinggi serangan jantung, stroke, atau penyakit ginjal.
