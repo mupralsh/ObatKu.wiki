@@ -5,7 +5,8 @@ https://www.who.int/health-topics/hypertension#:~:text=Hypertension%2C%20also%20
 https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/symptoms-causes/syc-20373410
 
 
-**HIPERTENSI **
+**HIPERTENSI**
+
 Apa yang dimaksud Hipertensi?
 Hipertensi adalah penyakit tekanan darah tinggi yang umumnya tidak menimbulkan gejala, namun kondisi tekanan darah yang tinggi jika dibiarkan akan memberikan risiko tinggi serangan jantung, stroke, atau penyakit ginjal.
 Saat petugas Kesehatan menyebutkan tekanan darah anda, mereka akan menyebutkan dua angka, misalnya 120/80. Angka diatas adalah tekanan di pembuluh darah saat jantung aktif memompa, sedangkan angka dibawahnya adalah tekanan di pembuluh darah saat jantung rileks tidak memompa.
@@ -24,7 +25,8 @@ Ada banyak cara yang sangat membantu menurunkan tekanan darah, diantaranya:
 Akan sangat membantu juga jika anda memiliki alat pengukur tekanan darah di rumah. Orang yang rutin memeriksa sendiri cenderung lebih patuh dan berhasil menurunkan tekanan darahnya, minta petugas kesehatan untuk mengajari anda cara menggunakannya.
 
 
-**OBAT UNTUK HIPERTENSI **
+**OBAT UNTUK HIPERTENSI**
+
 Mengapa saya perlu minum obat rutin jika saya Hipertensi?
 Selama tekanan darah anda tinggi, selama itu pula anda memiliki resiko lebih besar untuk menderita serangan jantung, stroke, kerusakan ginjal dan penyakit serius lainnya. Obat-obatan yang diberikan oleh dokter dapat mengurangi risiko ini dan memperpanjang harapan hidup anda.
 Mohon perhatikan bahwa anda harus mengkonsumsi sesuai petunjuk dokter. Tekanan darah tinggi pada umumnya tidak akan menimbulkan gejala, menyebabkan orang banyak meremehkan. Selain itu, minum obat rutin seumur hidup mungkin dianggap beban berat oleh kebanyakan orang. Namun ingat, minum obat rutin memperpanjang harapan hidup anda!
@@ -45,7 +47,8 @@ Beberapa jenis obat penurun tekanan darah yang paling umum adalah:
 Obat yang dokter berikan kepada anda akan bergantung pada berbagai penilaian, obat tersebut mungkin dianggap paling cocok untuk keadaan anda, tetap kontrol rutin dan jangan putus pengobatan.
 
 
-**DIET RENDAH NATRIUM **
+**DIET RENDAH NATRIUM**
+
 Apa yang dimaksud natrium?
 Natrium adalah senyawa utama yang terkandung dalam garam dapur. Natrium juga terdapat di berbagai makanan, bahkan di air sekalipun. Tubuh anda memerlukan Natrium agar dapat berfungsi dengan baik, namun kebanyakan orang mengkonsumsi jauh lebih banyak dari yang dibutuhkan tubuh.
 
@@ -87,7 +90,8 @@ Apakah obat-obatan juga mengandung natrium?
 Ya, beberapa obat-obatan mengandung natrium, jika anda membeli sendiri di apotek, hindari obat yang berlabel “natrium karbonat/sodium carbonate” atau “natrium bikarbonat/sodium bicarbonate” Kecuali dokter sendiri yang meresepkan kepada anda.
 
 
-**KOLESTEROL TINGGI **
+**KOLESTEROL TINGGI**
+
 Apa yang dimaksud kolesterol?
 Kolesterol adalah senyawa di dalam darah. Semua orang memiliki kolesterol. Kolesterol penting untuk kesehatan. Masalahnya adalah terkadang beberapa orang memiliki kolesterol yang terlalu tinggi. Jika kolesterol anda tinggi, anda memiliki risiko yang lebih untuk menderita serangan jantung, stroke, atau penyakit lainnya. Semakin tinggi kolesterol anda, semakin tinggi risiko penyakit yang ada.
 
@@ -129,6 +133,7 @@ Bahkan jika hanya terdapat sedikit penurunan kolesterol, anda akan lebih sehat s
 
 
 **DIET MENURUNKAN KOLESTEROL**
+
 Apakah bisa saya menurunkan kolesterol dengan mengubah diet?
 Ya, anda dapat membantu menurunkan kolesterol dengan menghindari daging merah, mentega, gorengan, keju, dan makanan lain yang mengandung lemak tidak sehat. Hal lain yang akan membantu diantaranya dengan mengkonsumsi lebih banyak serat dari buah dan sayuran.
 Namun jika anda berniat meningkatkan kesehatan, sebaiknya jangan fokus ke kolesterol saja. Berikut beberapa perubahan diet yang bisa menurunkan risiko penyakit jantung dan penyakit lainnya, meskipun tidak terlalu banyak menurunkan kolesterol.
@@ -152,7 +157,7 @@ Bagaimana dengan produk makanan/minuman yang meng-klaim mampu menurunkan koleste
 Sebaiknya hati-hati dengan produk-produk semacam ini. Banyak diantara produk seperti ini yang menambahkan ekstrak tanaman bernama “sterol” atau “stanol”. Ini memang dapat menurunkan kolesterol namun belum ada bukti apakah produk tersebut dapat menurunkan risiko serangan jantung atau stroke. Selain itu, penelitian hewan menunjukkan bahwa senyawa-senyawa ini dapat menimbulkan masalah kesehatan lain. Para ahli berpendapat bahwa diperlukan penelitian lebih lanjut sebelum produk semacam ini bisa dengan aman direkomendasikan ke masyarakat luas.
 
 
-**GAGAL JANTUNG **
+**GAGAL JANTUNG**
 
 Apa yang dimaksud dengan gagal jantung?
 Gagal jantung adalah kondisi dimana jantung tidak dapat memompa dengan baik. Jika jantung ketinggalan dalam melakukan tugas pompanya, cairan bisa menumpuk dalam tubuh dan organ-organ tubuh juga tidak dapat mendapat pasokan darah semestinya. Ini bisa berakibat munculnya beberapa gejala seperti pembengkakan kaki, kesulitan bernapas, atau rasa kelelahan.
