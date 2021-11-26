@@ -50,7 +50,7 @@ a.	Benar
 
 b.	Salah
 
-7.	Jika dibiarkan, penyakit hipertensi bisa menyebabkan kebutaan.
+7.	Jika dibiarkan, penyakit hipertensi bisa menyebabkan kerusakan ginjal.
 
 a.	Benar
 
