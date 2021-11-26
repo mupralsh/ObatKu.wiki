@@ -8,32 +8,61 @@ No. HP	:
 
 Silang salah satu jawaban.
 1.	Hipertensi adalah penyakit denyut nadi tinggi.
+
 a.	Benar
+
 b.	Salah
-2.	Tekanan darah normal adalah 130/80.
+
+2.	Tekanan darah normal adalah 130/90.
+
 a.	Benar
+
 b.	Salah
+
 3.	Penyakit Hipertensi bisa disembuhkan.
+
 a.	Benar
+
 b.	Salah
+
 4.	Hanya makanan asin yang mengandung garam yang akan menaikkan tekanan darah, bukan makanan manis.
+
 a.	Benar
+
 b.	Salah
+
 5.	Tegang leher pasti adalah gejala tekanan darah tinggi
+
 a.	Benar
+
 b.	Salah
+
 6.	Hipertensi tidak perlu diobati jika tidak ada gejala.
+
 a.	Benar
+
 b.	Salah
+
 7.	Jika dibiarkan, penyakit hipertensi bisa menyebabkan kebutaan.
+
 a.	Benar
+
 b.	Salah
+
 8.	Menurunkan berat badan berlebih bisa mengurangi risiko hipertensi.
+
 a.	Benar
+
 b.	Salah
+
 9.	Semua orang dengan hasil pemeriksaan kolesterol total meningkat harus diobati
+
 a.	Benar
+
 b.	Salah
+
 10.	Semua obat Hipertensi tidak memiliki efek samping
+
 a.	Benar
+
 b.	Salah
