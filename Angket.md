@@ -18,47 +18,47 @@ Silang salah satu jawaban.
 
 a.	Benar
 
-b.	Salah
+b.	Salah (10)
 
 2.	Tekanan darah normal adalah 130/90.
 
 a.	Benar
 
-b.	Salah
+b.	Salah (10)
 
 3.	Penyakit Hipertensi bisa disembuhkan.
 
 a.	Benar
 
-b.	Salah
+b.	Salah (10)
 
 4.	Hanya makanan asin yang mengandung garam yang akan menaikkan tekanan darah, bukan makanan manis.
 
 a.	Benar
 
-b.	Salah
+b.	Salah (10)
 
 5.	Tegang leher pasti adalah gejala tekanan darah tinggi
 
 a.	Benar
 
-b.	Salah
+b.	Salah (10)
 
 6.	Hipertensi tidak perlu diobati jika tidak ada gejala.
 
 a.	Benar
 
-b.	Salah
+b.	Salah (10)
 
 7.	Jika dibiarkan, penyakit hipertensi bisa menyebabkan kerusakan ginjal.
 
-a.	Benar
+a.	Benar (10)
 
 b.	Salah
 
 8.	Menurunkan berat badan berlebih bisa mengurangi risiko hipertensi.
 
-a.	Benar
+a.	Benar (10)
 
 b.	Salah
 
@@ -66,10 +66,10 @@ b.	Salah
 
 a.	Benar
 
-b.	Salah
+b.	Salah (10)
 
 10.	Semua obat Hipertensi tidak memiliki efek samping
 
 a.	Benar
 
-b.	Salah
+b.	Salah (10)
